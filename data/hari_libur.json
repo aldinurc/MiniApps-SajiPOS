@@ -1,0 +1,327 @@
+{
+  "jenis_hari": "hari_libur",
+  "hari": "Hari Libur",
+  "_catatan": "Riwayat hari libur (Sabtu, Minggu & tanggal merah) + daftar tanggal merah (libur nasional). Senin-Jumat otomatis hari biasa (hari_biasa.json). Tambahkan tanggal baru di 'daftar' (YYYY-MM-DD). Sumber 2027: SKB 3 Menteri; 2026 hanya Natal.",
+  "cuti_bersama_ikut_holiday": true,
+  "daftar": [
+    {
+      "tanggal": "2026-12-24",
+      "keterangan": "Kelahiran Yesus Kristus (Natal)",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2026-12-25",
+      "keterangan": "Kelahiran Yesus Kristus (Natal)",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-01-01",
+      "keterangan": "Tahun Baru 2027 Masehi",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-01-05",
+      "keterangan": "Isra Mikraj Nabi Muhammad SAW 1448 H",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-02-05",
+      "keterangan": "Tahun Baru Imlek 2578 Kongzili",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-02-06",
+      "keterangan": "Tahun Baru Imlek 2578 Kongzili",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-03-08",
+      "keterangan": "Hari Suci Nyepi (Tahun Baru Saka 1949)",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-03-09",
+      "keterangan": "Idul Fitri 1448 H",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-03-10",
+      "keterangan": "Idul Fitri 1448 H",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-03-11",
+      "keterangan": "Idul Fitri 1448 H",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-03-12",
+      "keterangan": "Idul Fitri 1448 H",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-03-15",
+      "keterangan": "Idul Fitri 1448 H",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-03-25",
+      "keterangan": "Wafat Yesus Kristus",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-03-26",
+      "keterangan": "Wafat Yesus Kristus",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-03-28",
+      "keterangan": "Kebangkitan Yesus Kristus (Paskah)",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-05-01",
+      "keterangan": "Hari Buruh Internasional",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-05-06",
+      "keterangan": "Kenaikan Yesus Kristus",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-05-17",
+      "keterangan": "Idul Adha 1448 H",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-05-18",
+      "keterangan": "Idul Adha 1448 H",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-05-19",
+      "keterangan": "Hari Raya Waisak 2571 BE",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-05-20",
+      "keterangan": "Hari Raya Waisak 2571 BE",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-06-01",
+      "keterangan": "Hari Lahir Pancasila",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-06-06",
+      "keterangan": "1 Muharam Tahun Baru Islam 1449 H",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-08-15",
+      "keterangan": "Maulid Nabi Muhammad SAW",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-08-17",
+      "keterangan": "Proklamasi Kemerdekaan",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-12-24",
+      "keterangan": "Kelahiran Yesus Kristus (Natal)",
+      "jenis": "Cuti Bersama"
+    },
+    {
+      "tanggal": "2027-12-25",
+      "keterangan": "Kelahiran Yesus Kristus (Natal)",
+      "jenis": "Libur Nasional"
+    },
+    {
+      "tanggal": "2027-12-26",
+      "keterangan": "Isra Mikraj Nabi Muhammad SAW 1449 H",
+      "jenis": "Libur Nasional"
+    }
+  ],
+  "riwayat": [
+    {
+      "tanggal": "2026-12-06",
+      "jenis_hari": "hari_libur",
+      "hari": "Minggu",
+      "alasan_holiday": "Hari Minggu",
+      "jumlah_transaksi": 0,
+      "per_jam": {},
+      "per_menu": {
+        "MKN01": {
+          "nama": "Nasi Goreng",
+          "terjual": 0,
+          "pendapatan": 0,
+          "stok_awal": 20,
+          "tambahan": 0,
+          "koreksi": 0,
+          "stok_akhir": 20
+        },
+        "MKN02": {
+          "nama": "Soto Ayam",
+          "terjual": 0,
+          "pendapatan": 0,
+          "stok_awal": 15,
+          "tambahan": 0,
+          "koreksi": 0,
+          "stok_akhir": 15
+        },
+        "MKN03": {
+          "nama": "Ayam Bakar",
+          "terjual": 0,
+          "pendapatan": 0,
+          "stok_awal": 10,
+          "tambahan": 0,
+          "koreksi": 0,
+          "stok_akhir": 10
+        },
+        "MNM01": {
+          "nama": "Es Teh",
+          "terjual": 0,
+          "pendapatan": 0,
+          "stok_awal": 50,
+          "tambahan": 0,
+          "koreksi": 0,
+          "stok_akhir": 50
+        },
+        "MNM02": {
+          "nama": "Jus Jeruk",
+          "terjual": 0,
+          "pendapatan": 0,
+          "stok_awal": 30,
+          "tambahan": 0,
+          "koreksi": 0,
+          "stok_akhir": 30
+        }
+      },
+      "per_bahan": {
+        "BHN01": {
+          "nama": "Beras",
+          "satuan": "kg",
+          "stok_awal": 20.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 20.0
+        },
+        "BHN02": {
+          "nama": "Daging ayam",
+          "satuan": "kg",
+          "stok_awal": 10.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 10.0
+        },
+        "BHN03": {
+          "nama": "Telur",
+          "satuan": "butir",
+          "stok_awal": 120.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 120.0
+        },
+        "BHN04": {
+          "nama": "Minyak goreng",
+          "satuan": "liter",
+          "stok_awal": 8.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 8.0
+        },
+        "BHN05": {
+          "nama": "Bawang merah",
+          "satuan": "kg",
+          "stok_awal": 3.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 3.0
+        },
+        "BHN06": {
+          "nama": "Cabai",
+          "satuan": "kg",
+          "stok_awal": 2.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 2.0
+        },
+        "BHN07": {
+          "nama": "Kecap manis",
+          "satuan": "liter",
+          "stok_awal": 4.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 4.0
+        },
+        "BHN08": {
+          "nama": "Bihun",
+          "satuan": "kg",
+          "stok_awal": 3.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 3.0
+        },
+        "BHN09": {
+          "nama": "Teh",
+          "satuan": "kg",
+          "stok_awal": 1.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 1.0
+        },
+        "BHN10": {
+          "nama": "Gula",
+          "satuan": "kg",
+          "stok_awal": 8.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 8.0
+        },
+        "BHN11": {
+          "nama": "Jeruk",
+          "satuan": "kg",
+          "stok_awal": 6.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 6.0
+        },
+        "BHN12": {
+          "nama": "Es batu",
+          "satuan": "kg",
+          "stok_awal": 20.0,
+          "pakai": 0,
+          "restock": 0,
+          "wastage": 0,
+          "koreksi": 0,
+          "stok_akhir": 20.0
+        }
+      }
+    }
+  ]
+}

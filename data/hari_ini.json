@@ -1,0 +1,119 @@
+{
+  "tanggal_aktif": "2026-12-06",
+  "evaluasi_malam": null,
+  "stok_menu_hari": {
+    "MKN01": {
+      "stok_awal": 20,
+      "tambahan": 0,
+      "koreksi": 0
+    },
+    "MKN02": {
+      "stok_awal": 15,
+      "tambahan": 0,
+      "koreksi": 0
+    },
+    "MKN03": {
+      "stok_awal": 10,
+      "tambahan": 0,
+      "koreksi": 0
+    },
+    "MNM01": {
+      "stok_awal": 50,
+      "tambahan": 0,
+      "koreksi": 0
+    },
+    "MNM02": {
+      "stok_awal": 30,
+      "tambahan": 0,
+      "koreksi": 0
+    }
+  },
+  "stok_bahan_hari": {
+    "BHN01": {
+      "stok_awal": 20.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN02": {
+      "stok_awal": 10.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN03": {
+      "stok_awal": 120.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN04": {
+      "stok_awal": 8.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN05": {
+      "stok_awal": 3.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN06": {
+      "stok_awal": 2.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN07": {
+      "stok_awal": 4.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN08": {
+      "stok_awal": 3.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN09": {
+      "stok_awal": 1.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN10": {
+      "stok_awal": 8.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN11": {
+      "stok_awal": 6.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    },
+    "BHN12": {
+      "stok_awal": 20.0,
+      "pakai": 0,
+      "restock": 0,
+      "wastage": 0,
+      "koreksi": 0
+    }
+  },
+  "pesanan": [],
+  "transaksi": []
+}
