@@ -1,0 +1,139 @@
+{
+  "menu": [
+    {
+      "kode": "MKN01",
+      "jenis": "Makanan",
+      "nama": "Nasi Goreng",
+      "harga": 25000,
+      "stok": 20,
+      "station": "Dapur Utama",
+      "resep": [
+        {
+          "bahan": "BHN01",
+          "jumlah": 0.12
+        },
+        {
+          "bahan": "BHN03",
+          "jumlah": 1
+        },
+        {
+          "bahan": "BHN05",
+          "jumlah": 0.015
+        },
+        {
+          "bahan": "BHN06",
+          "jumlah": 0.01
+        },
+        {
+          "bahan": "BHN07",
+          "jumlah": 0.015
+        },
+        {
+          "bahan": "BHN04",
+          "jumlah": 0.02
+        }
+      ],
+      "tingkat_pedas": 2
+    },
+    {
+      "kode": "MKN02",
+      "jenis": "Makanan",
+      "nama": "Soto Ayam",
+      "harga": 22000,
+      "stok": 15,
+      "station": "Dapur Utama",
+      "resep": [
+        {
+          "bahan": "BHN02",
+          "jumlah": 0.1
+        },
+        {
+          "bahan": "BHN08",
+          "jumlah": 0.03
+        },
+        {
+          "bahan": "BHN05",
+          "jumlah": 0.01
+        },
+        {
+          "bahan": "BHN04",
+          "jumlah": 0.01
+        }
+      ],
+      "tingkat_pedas": 1
+    },
+    {
+      "kode": "MKN03",
+      "jenis": "Makanan",
+      "nama": "Ayam Bakar",
+      "harga": 30000,
+      "stok": 10,
+      "station": "Dapur Utama",
+      "resep": [
+        {
+          "bahan": "BHN02",
+          "jumlah": 0.25
+        },
+        {
+          "bahan": "BHN07",
+          "jumlah": 0.03
+        },
+        {
+          "bahan": "BHN04",
+          "jumlah": 0.02
+        },
+        {
+          "bahan": "BHN01",
+          "jumlah": 0.12
+        }
+      ],
+      "tingkat_pedas": 1
+    },
+    {
+      "kode": "MNM01",
+      "jenis": "Minuman",
+      "nama": "Es Teh",
+      "harga": 6000,
+      "stok": 50,
+      "station": "Bar",
+      "resep": [
+        {
+          "bahan": "BHN09",
+          "jumlah": 0.005
+        },
+        {
+          "bahan": "BHN10",
+          "jumlah": 0.02
+        },
+        {
+          "bahan": "BHN12",
+          "jumlah": 0.1
+        }
+      ],
+      "ukuran": "M"
+    },
+    {
+      "kode": "MNM02",
+      "jenis": "Minuman",
+      "nama": "Jus Jeruk",
+      "harga": 12000,
+      "stok": 30,
+      "station": "Bar",
+      "resep": [
+        {
+          "bahan": "BHN11",
+          "jumlah": 0.3
+        },
+        {
+          "bahan": "BHN10",
+          "jumlah": 0.015
+        },
+        {
+          "bahan": "BHN12",
+          "jumlah": 0.08
+        }
+      ],
+      "ukuran": "L"
+    }
+  ]
+}
