@@ -1,0 +1,354 @@
+{
+  "meja": [
+    {
+      "nomor": 1,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 2,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 3,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 4,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 5,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 6,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 7,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 8,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 9,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 10,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 11,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 12,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 13,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 14,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 15,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 16,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 17,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 18,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 19,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 20,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 21,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 22,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 23,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 24,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 25,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 26,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 27,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 28,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 29,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 30,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 31,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 32,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 33,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 34,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 35,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 36,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 37,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 38,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 39,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 40,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 41,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 42,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 43,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 44,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 45,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 46,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 47,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 48,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 49,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    },
+    {
+      "nomor": 50,
+      "status": "Kosong",
+      "id_pesanan": null,
+      "gabung_ke": null,
+      "gabungan": []
+    }
+  ]
+}
