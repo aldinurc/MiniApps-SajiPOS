@@ -1,0 +1,14 @@
+{
+  "supplier": [
+    {
+      "id": "SUP01",
+      "nama": "UD Pasar Segar",
+      "whatsapp": "081200000001"
+    },
+    {
+      "id": "SUP02",
+      "nama": "CV Minuman Nusantara",
+      "whatsapp": "081200000002"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Opsional (aplikasi tetap jalan tanpanya): gambar QR meja & QRIS
+qrcode[pil]>=7.4
+
+# Opsional: kirim WhatsApp lewat WhatsApp Web (NOTIFIER=pywhatkit)
+pywhatkit>=5.4

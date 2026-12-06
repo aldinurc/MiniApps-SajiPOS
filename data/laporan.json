@@ -1,0 +1,22 @@
+{
+  "laporan": [
+    {
+      "tanggal": "2026-12-06",
+      "hari": "Minggu",
+      "jenis_hari": "hari_libur",
+      "alasan_holiday": "Hari Minggu",
+      "jumlah_transaksi": 0,
+      "jumlah_pesanan_batal": 0,
+      "omzet": 0,
+      "service": 0,
+      "pajak": 0,
+      "total_diterima": 0,
+      "hpp": 0,
+      "laba_kotor": 0,
+      "food_cost_persen": 0.0,
+      "per_metode": {},
+      "menu_terlaris": [],
+      "diperbarui": "2026-12-06T19:55:01"
+    }
+  ]
+}

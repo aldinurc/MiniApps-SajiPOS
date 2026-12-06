@@ -1,0 +1,100 @@
+{
+  "bahan": [
+    {
+      "kode": "BHN01",
+      "nama": "Beras",
+      "satuan": "kg",
+      "stok": 20.0,
+      "harga_beli": 13000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN02",
+      "nama": "Daging ayam",
+      "satuan": "kg",
+      "stok": 10.0,
+      "harga_beli": 38000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN03",
+      "nama": "Telur",
+      "satuan": "butir",
+      "stok": 120.0,
+      "harga_beli": 2200.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN04",
+      "nama": "Minyak goreng",
+      "satuan": "liter",
+      "stok": 8.0,
+      "harga_beli": 18000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN05",
+      "nama": "Bawang merah",
+      "satuan": "kg",
+      "stok": 3.0,
+      "harga_beli": 35000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN06",
+      "nama": "Cabai",
+      "satuan": "kg",
+      "stok": 2.0,
+      "harga_beli": 60000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN07",
+      "nama": "Kecap manis",
+      "satuan": "liter",
+      "stok": 4.0,
+      "harga_beli": 25000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN08",
+      "nama": "Bihun",
+      "satuan": "kg",
+      "stok": 3.0,
+      "harga_beli": 20000.0,
+      "id_supplier": "SUP01"
+    },
+    {
+      "kode": "BHN09",
+      "nama": "Teh",
+      "satuan": "kg",
+      "stok": 1.0,
+      "harga_beli": 90000.0,
+      "id_supplier": "SUP02"
+    },
+    {
+      "kode": "BHN10",
+      "nama": "Gula",
+      "satuan": "kg",
+      "stok": 8.0,
+      "harga_beli": 16000.0,
+      "id_supplier": "SUP02"
+    },
+    {
+      "kode": "BHN11",
+      "nama": "Jeruk",
+      "satuan": "kg",
+      "stok": 6.0,
+      "harga_beli": 20000.0,
+      "id_supplier": "SUP02"
+    },
+    {
+      "kode": "BHN12",
+      "nama": "Es batu",
+      "satuan": "kg",
+      "stok": 20.0,
+      "harga_beli": 3000.0,
+      "id_supplier": "SUP02"
+    }
+  ]
+}
