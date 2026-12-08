@@ -34,7 +34,7 @@ Fitur yang **tidak** ada: split bill, split payment, dan take away.
 
 Aplikasi dibagi menjadi tiga lapisan agar tanggung jawab terpisah (Separation of Concerns).
 
-![Diagram kelas Resto Terpadu](docs/diagram_kelas.jpg)
+![Diagram kelas Resto Terpadu](Diagram/diagram_kelas.jpg)
 
 | Lapisan | Isi | Tugas |
 |---|---|---|
@@ -67,7 +67,7 @@ Catatan membaca diagram: gambar di atas adalah gambaran konseptual. Nama pada ko
 
 ## Alur Aplikasi
 
-![Alur aplikasi Resto Terpadu](docs/diagram_alur.jpg)
+![Alur aplikasi Resto Terpadu](Diagram/diagram_alur.jpg)
 
 1. **Mulai aplikasi**: `main.py` membaca `.env`, memilih notifier, dan memuat data JSON sesuai tanggal hari ini.
 2. **Kasir dan pemesanan**: kasir memilih meja, menambah menu beserta catatan, lalu sistem menghitung tagihan (subtotal + service 5% + pajak 10%).
